@@ -1,0 +1,21 @@
+# Private keys and certificates
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Environment secrets
+.env
+.env.*
+
+# Backups and mail data
+*.bak
+*.backup
+*.mbox
+maildata/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
