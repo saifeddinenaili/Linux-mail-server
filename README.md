@@ -25,10 +25,6 @@ The infrastructure allows local users to send, receive and access emails through
 - Server IP: 192.168.159.10
 - Users: Alice and Bob
 
-## Architecture Diagram
-
-![Mail Server Architecture](screenshots/01-architecture.png)
-
 ## Main Features
 
 - Local email communication.
